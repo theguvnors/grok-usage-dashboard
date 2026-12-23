@@ -4,7 +4,7 @@ Open-source interactive dashboard to visualize Grok bot usage across agents. Sel
 
 ## Live preview
 
-Open [index.html](https://theguvnors.github.io/grok-usage-dashboard/) after enabling GitHub Pages, or view the raw file.
+Open [the live dashboard](https://theguvnors.github.io/grok-usage-dashboard/) or view the raw file.
 
 ## What's inside
 
@@ -17,7 +17,7 @@ Open [index.html](https://theguvnors.github.io/grok-usage-dashboard/) after enab
 
 1. Fork this repo.
 2. Edit the data in `index.html` (the Chart.js dataset and the table rows) with your own Grok bot usage numbers.
-3. Enable GitHub Pages: repo Settings → Pages → Source: Deploy from branch → master / root.
+3. GitHub Actions deploys the site from `master`. If Pages is not enabled yet, the first workflow run configures it; alternatively, set repo Settings → Pages → Source to GitHub Actions.
 4. Share the resulting URL or the HTML file with colleagues.
 
 This is a static snapshot based on one user's analysis. For a living version, wire a Grok Bot to regenerate the HTML on a schedule and commit it back.
